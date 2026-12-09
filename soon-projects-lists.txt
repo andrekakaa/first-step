@@ -3,3 +3,5 @@ List of Projects & Tasks
 - Belajar mengenai Git & GitHub
 - Belajar Linear Algebra untuk kebutuhan pengembangan ilmu pengetahuan robotika
 - Belajar bahasa pemrograman python untuk kebutuhan AI Development
+Mimpi masa depan
+- 2 sampai 3 tahun ke depan ingin punya laptop dengan spesifikasi lebih tinggi
