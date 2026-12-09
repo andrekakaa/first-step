@@ -1,0 +1,5 @@
+List of Projects & Tasks
+- Jalankan Raya Creatures dengan konten yang dibuat oleh Agentic AI
+- Belajar mengenai Git & GitHub
+- Belajar Linear Algebra untuk kebutuhan pengembangan ilmu pengetahuan robotika
+- Belajar bahasa pemrograman python untuk kebutuhan AI Development
